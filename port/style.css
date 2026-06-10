@@ -1,0 +1,38 @@
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f0f2f5;
+}
+
+.container{
+    width:80%;
+    max-width:800px;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+.profile{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+}
+
+h1{
+    color:#003366;
+}
+
+.title{
+    color:gray;
+    font-size:18px;
+}
+img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    display:block;
+    margin:auto;
+}
